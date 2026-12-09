@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/SrishtiJayara/LEETCODE/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/SrishtiJayara/LEETCODE/tree/master/0160-intersection-of-two-linked-lists) |
 | [0229-majority-element-ii](https://github.com/SrishtiJayara/LEETCODE/tree/master/0229-majority-element-ii) |
+| [0290-word-pattern](https://github.com/SrishtiJayara/LEETCODE/tree/master/0290-word-pattern) |
 | [0398-random-pick-index](https://github.com/SrishtiJayara/LEETCODE/tree/master/0398-random-pick-index) |
 | [0451-sort-characters-by-frequency](https://github.com/SrishtiJayara/LEETCODE/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/SrishtiJayara/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
@@ -229,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/SrishtiJayara/LEETCODE/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/SrishtiJayara/LEETCODE/tree/master/0165-compare-version-numbers) |
 | [0171-excel-sheet-column-number](https://github.com/SrishtiJayara/LEETCODE/tree/master/0171-excel-sheet-column-number) |
+| [0290-word-pattern](https://github.com/SrishtiJayara/LEETCODE/tree/master/0290-word-pattern) |
 | [0402-remove-k-digits](https://github.com/SrishtiJayara/LEETCODE/tree/master/0402-remove-k-digits) |
 | [0451-sort-characters-by-frequency](https://github.com/SrishtiJayara/LEETCODE/tree/master/0451-sort-characters-by-frequency) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/SrishtiJayara/LEETCODE/tree/master/0521-longest-uncommon-subsequence-i) |
