@@ -469,6 +469,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/SrishtiJayara/LEETCODE/tree/master/0067-add-binary) |
 | [0089-gray-code](https://github.com/SrishtiJayara/LEETCODE/tree/master/0089-gray-code) |
+| [0190-reverse-bits](https://github.com/SrishtiJayara/LEETCODE/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/SrishtiJayara/LEETCODE/tree/master/0191-number-of-1-bits) |
 | [0461-hamming-distance](https://github.com/SrishtiJayara/LEETCODE/tree/master/0461-hamming-distance) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/SrishtiJayara/LEETCODE/tree/master/1018-binary-prefix-divisible-by-5) |
@@ -565,6 +566,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0190-reverse-bits](https://github.com/SrishtiJayara/LEETCODE/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/SrishtiJayara/LEETCODE/tree/master/0191-number-of-1-bits) |
 | [0240-search-a-2d-matrix-ii](https://github.com/SrishtiJayara/LEETCODE/tree/master/0240-search-a-2d-matrix-ii) |
 ## Ternary Search
